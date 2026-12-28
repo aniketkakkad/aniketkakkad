@@ -101,6 +101,7 @@ Explore my documentation and practical testing knowledge:
 - [Performance Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Performance-Testing)
 - [Automation Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Automation-Testing)
 - [Security Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Security-Testing)
+- [Database Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Database-Testing)
 - [QA Leadership](https://github.com/aniketkakkad/QA-Portfolio/tree/main/QA-Leadership)
 - [Project Management](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Project-Management)
 - [Project Portfolio](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Projects)
