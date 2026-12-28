@@ -1,59 +1,67 @@
+
 # Hi, I'm Aniket Kakkad 👋
 
-### QA Engineer | Project Manager | Software Quality & Delivery
+### QA Lead | IT Project Management | Quality Engineering
 
-I am a QA and Project Management professional with experience in software testing, requirement analysis, sprint coordination, and end-to-end project delivery.
+I am a Quality Assurance and Project Management professional involved in leading QA teams, managing software projects, coordinating with clients, and ensuring quality delivery across web and mobile applications.
 
-I work closely with clients, developers, and cross-functional teams to understand business requirements, identify gaps, ensure software quality, and deliver reliable solutions.
+I independently manage QA activities, assign and review team tasks, coordinate with developers, understand client requirements, and oversee project delivery. I also participate in QA recruitment by conducting technical interviews and evaluating candidates.
 
-### 👨‍💻 About Me
-
-- 🔍 Experienced in Functional, Regression, Smoke, and UAT Testing.
-- 📊 Hands-on experience with Performance and Load Testing using Apache JMeter.
-- 🛡️ Exploring Web Application Security Testing using Burp Suite.
-- 🤖 Learning and implementing Automation Testing using Playwright and JavaScript.
-- 🔗 Experienced in API Testing and HTTP Request/Response Analysis.
-- ☁️ Hands-on exposure to Google Cloud Platform (GCP) application testing.
-- 📋 Experienced in Agile, Scrum, Sprint Planning, Jira, and Project Coordination.
-- 🤝 Skilled in requirement analysis, client communication, and QA delivery management.
-
-### 🛠️ Technical Skills & Tools
-
-**Testing:** Manual Testing, Functional Testing, Regression Testing, Smoke Testing, Sanity Testing, UAT
-
-**Performance Testing:** Apache JMeter, Load Testing, Performance Analysis
-
-**Security Testing:** Burp Suite, HTTP Traffic Analysis, Web Application Security Testing
-
-**Automation:** Playwright, JavaScript
-
-**API Testing:** Postman, REST API Testing, HTTP Methods
-
-**Project Management:** Agile, Scrum, Sprint Planning, Jira, Requirement Analysis
-
-**Cloud & Technical:** Google Cloud Platform (GCP), SQL, Browser DevTools
-
-### 📂 Featured Projects
-
-- Techspecs Info
-- Securecreds
-- Jumpspark
-- Executive Co-pilot
-- ExecConnect
-
-### 🎯 Current Focus
-
-- Building practical Playwright automation frameworks.
-- Improving performance testing and analysis using JMeter.
-- Developing hands-on web security testing skills using Burp Suite.
-- Strengthening API testing and technical troubleshooting.
-- Improving software quality processes and project delivery practices.
-
-### 🤝 Let's Connect
-
-- LinkedIn: [Add your LinkedIn URL]
-- GitHub: [https://github.com/aniketkakkad](https://github.com/aniketkakkad)
+My professional focus combines **QA Leadership, Project Management, Technical Testing, and Client Coordination**.
 
 ---
 
-⭐ *Focused on delivering quality software through structured testing, technical learning, and effective project management.*
+## Professional Expertise
+
+- **QA Leadership:** Team management, task allocation, work reviews, mentoring, and quality ownership.
+- **Project Management:** Sprint planning, requirement analysis, estimation, coordination, and delivery tracking.
+- **Client Management:** Direct client communication, requirement clarification, and stakeholder coordination.
+- **Recruitment:** QA technical interviews and candidate evaluation.
+- **Quality Engineering:** Functional, API, performance, security, database, and automation testing.
+
+## Technical Skills
+
+| Category | Skills & Tools |
+|---|---|
+| Manual Testing | Functional, Regression, Smoke, Sanity, UAT |
+| API Testing | Postman, REST API Testing |
+| Performance Testing | Apache JMeter |
+| Security Testing | Burp Suite, OWASP Concepts |
+| Automation Testing | Playwright, JavaScript |
+| Database Testing | SQL |
+| Project Management | Agile, Scrum, Jira |
+| Other Tools | GCP, Browser DevTools |
+
+## Project Experience
+
+- **TechSpecs Info** – Mobile specifications and product-selling platform.
+- **SecureCreds** – Security-focused credential management platform.
+- **JumpSpark** – Fleet development and management platform for home-service businesses.
+- **Executive Co-Pilot** – Workplace productivity and employee insight platform.
+- **ExecConnect** – Multi-tenant employee engagement and internal communication platform.
+
+## QA Portfolio
+
+I maintain a dedicated repository containing my testing documentation, practical examples, and professional knowledge.
+
+👉 [Explore My QA Portfolio](https://github.com/aniketkakkad/QA-Portfolio)
+
+Topics covered:
+
+- Manual Testing
+- API Testing
+- Performance Testing
+- Automation Testing
+- Security Testing
+- Database Testing
+- QA Leadership & Team Management
+- Agile Project Management
+
+## Connect With Me
+
+- **LinkedIn:** [Aniket Kakkad](https://www.linkedin.com/in/aniket-kakkad-5b661b2a3/)
+- **GitHub:** [aniketkakkad](https://github.com/aniketkakkad)
+
+---
+
+*Focused on quality, ownership, collaboration, and successful software delivery.*
