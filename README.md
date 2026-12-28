@@ -1,67 +1,120 @@
 
 # Hi, I'm Aniket Kakkad 👋
 
-### QA Lead | IT Project Management | Quality Engineering
+### QA Lead | IT Project Manager | Product Ownership | Quality Engineering
 
-I am a Quality Assurance and Project Management professional involved in leading QA teams, managing software projects, coordinating with clients, and ensuring quality delivery across web and mobile applications.
+I am a Quality Assurance and Project Management professional with experience in managing QA teams, coordinating end-to-end project delivery, understanding business requirements, and driving product improvements.
 
-I independently manage QA activities, assign and review team tasks, coordinate with developers, understand client requirements, and oversee project delivery. I also participate in QA recruitment by conducting technical interviews and evaluating candidates.
+My responsibilities go beyond testing. I independently manage QA activities and team deliverables, coordinate directly with clients, work closely with developers and UI/UX designers, and contribute to product conceptualization, feature planning, and technical improvements.
 
-My professional focus combines **QA Leadership, Project Management, Technical Testing, and Client Coordination**.
+## What I Do
 
----
-
-## Professional Expertise
-
-- **QA Leadership:** Team management, task allocation, work reviews, mentoring, and quality ownership.
-- **Project Management:** Sprint planning, requirement analysis, estimation, coordination, and delivery tracking.
-- **Client Management:** Direct client communication, requirement clarification, and stakeholder coordination.
-- **Recruitment:** QA technical interviews and candidate evaluation.
-- **Quality Engineering:** Functional, API, performance, security, database, and automation testing.
+- **QA Leadership:** Manage QA team activities, assign tasks, review deliverables, monitor progress, and maintain quality standards.
+- **Project Management:** Handle requirement analysis, sprint planning, estimations, task coordination, and project delivery.
+- **Product Ownership:** Contribute to product ideas, feature planning, functionality, and product direction.
+- **UI/UX Coordination:** Define UI/UX expectations and coordinate with designers and developers for implementation.
+- **Security & Infrastructure:** Review potential security concerns, suggest security improvements, and coordinate server-related activities.
+- **Client Management:** Communicate directly with clients, clarify requirements, and coordinate solutions with technical teams.
 
 ## Technical Skills
 
-| Category | Skills & Tools |
-|---|---|
-| Manual Testing | Functional, Regression, Smoke, Sanity, UAT |
-| API Testing | Postman, REST API Testing |
-| Performance Testing | Apache JMeter |
-| Security Testing | Burp Suite, OWASP Concepts |
-| Automation Testing | Playwright, JavaScript |
-| Database Testing | SQL |
-| Project Management | Agile, Scrum, Jira |
-| Other Tools | GCP, Browser DevTools |
+**Quality Assurance**
+- Manual Testing
+- Functional, Regression, Smoke, Sanity & UAT Testing
+- Test Plans, Test Scenarios & Test Cases
+- Defect Tracking & Bug Lifecycle
 
-## Project Experience
+**API & Performance Testing**
+- Postman
+- REST API Testing
+- Apache JMeter
+- Load & Performance Testing
 
-- **TechSpecs Info** – Mobile specifications and product-selling platform.
-- **SecureCreds** – Security-focused credential management platform.
-- **JumpSpark** – Fleet development and management platform for home-service businesses.
-- **Executive Co-Pilot** – Workplace productivity and employee insight platform.
-- **ExecConnect** – Multi-tenant employee engagement and internal communication platform.
+**Security & Automation**
+- Burp Suite
+- OWASP Security Concepts
+- Playwright
+- JavaScript
+
+**Database & Tools**
+- SQL & Database Validation
+- Google Cloud Platform (GCP)
+- Jira
+- Chrome DevTools
+- Git & GitHub
+
+**Project & Delivery Management**
+- Agile & Scrum
+- Sprint Planning & Grooming
+- Requirement Analysis
+- Team Management
+- Client Communication
+- Release Coordination
+
+## Product & Project Experience
+
+### 1. TechSpecs Info
+Company-owned mobile specifications and product platform.
+
+- Contributed to the original product concept and overall direction.
+- Suggested and planned new features and functionality.
+- Defined UI/UX expectations and coordinated implementation with designers and developers.
+- Managed server-related activities and product development coordination.
+- Reviewed implementation and product quality.
+
+### 2. SecureCreds
+Company-owned security-focused credential management platform.
+
+- Contributed to product conceptualization and feature planning.
+- Defined product functionality and UI/UX expectations.
+- Reviewed potential vulnerabilities and security concerns.
+- Suggested and introduced security improvements and additional protection measures.
+- Coordinated with developers on implementation and managed server-related activities.
+
+### 3. JumpSpark
+Fleet development and management platform focused on helping home-service businesses build, scale, and manage fleet operations.
+
+- Contributed to project coordination and quality activities.
+- Supported requirement understanding and implementation reviews.
+
+### 4. Executive Co-Pilot
+Workplace productivity and employee insight platform.
+
+- Contributed to project coordination and QA activities.
+- Supported requirement clarification and product quality.
+
+### 5. ExecConnect
+Multi-tenant employee engagement and internal communication platform.
+
+- Manage QA activities and delivery coordination.
+- Handle requirement analysis and client communication.
+- Coordinate with developers and stakeholders.
+- Oversee functional, API, performance, security, and automation testing activities.
+- Support sprint planning, release readiness, and quality reviews.
 
 ## QA Portfolio
 
-I maintain a dedicated repository containing my testing documentation, practical examples, and professional knowledge.
+Explore my documentation and practical testing knowledge:
 
-👉 [Explore My QA Portfolio](https://github.com/aniketkakkad/QA-Portfolio)
+- [Manual Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Manual-Testing)
+- [API Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/API-Testing)
+- [Performance Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Performance-Testing)
+- [Automation Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Automation-Testing)
+- [Security Testing](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Security-Testing)
+- [QA Leadership](https://github.com/aniketkakkad/QA-Portfolio/tree/main/QA-Leadership)
+- [Project Management](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Project-Management)
+- [Project Portfolio](https://github.com/aniketkakkad/QA-Portfolio/tree/main/Projects)
 
-Topics covered:
+## Education
 
-- Manual Testing
-- API Testing
-- Performance Testing
-- Automation Testing
-- Security Testing
-- Database Testing
-- QA Leadership & Team Management
-- Agile Project Management
+**Master of Computer Applications (MCA)**  
+Sarvajanik College of Engineering & Technology | 2022–2024
 
 ## Connect With Me
 
-- **LinkedIn:** [Aniket Kakkad](https://www.linkedin.com/in/aniket-kakkad-5b661b2a3/)
-- **GitHub:** [aniketkakkad](https://github.com/aniketkakkad)
+- [LinkedIn](https://www.linkedin.com/in/aniket-kakkad-5b661b2a3/)
+- [GitHub](https://github.com/aniketkakkad)
 
 ---
 
-*Focused on quality, ownership, collaboration, and successful software delivery.*
+*Focused on building quality products, leading teams, improving processes, and delivering reliable software solutions.*
